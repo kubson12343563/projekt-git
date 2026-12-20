@@ -1,3 +1,4 @@
+print("dziennik ucznia")
 print("witaj w e-dzienniku")
 print("matematyka: 5")
 print("polski: 3")
