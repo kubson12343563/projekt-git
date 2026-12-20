@@ -1,0 +1,1 @@
+print("temperatura w polsce")
